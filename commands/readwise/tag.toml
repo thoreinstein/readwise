@@ -1,0 +1,6 @@
+description = "Search highlights with a specific tag."
+prompt = """
+Activate the expert-librarian skill.
+
+Search my Readwise highlights for items tagged with: {{args}}.
+"""

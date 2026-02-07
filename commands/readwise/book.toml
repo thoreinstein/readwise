@@ -1,0 +1,6 @@
+description = "Search highlights from a specific book or article title."
+prompt = """
+Activate the expert-librarian skill.
+
+Search my Readwise highlights for content from the following title: {{args}}.
+"""

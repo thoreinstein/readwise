@@ -1,0 +1,6 @@
+description = "Search highlights from a specific author."
+prompt = """
+Activate the expert-librarian skill.
+
+Search my Readwise highlights for anything written by {{args}}.
+"""

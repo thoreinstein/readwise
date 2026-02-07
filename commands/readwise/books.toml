@@ -1,0 +1,6 @@
+description = "List the most recent books and articles you have read."
+prompt = """
+Activate the readwise librarian skill.
+
+Please list the {{args}} most recent books or articles I have in my Readwise account, including their author and the number of highlights.
+"""

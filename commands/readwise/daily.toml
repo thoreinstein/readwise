@@ -1,0 +1,8 @@
+description = "Review your daily Readwise highlights or surface random insights."
+prompt = """
+Activate the readwise librarian skill.
+
+Please retrieve a set of random highlights from my Readwise account and present them to me for inspiration.
+"""
+
+

@@ -1,0 +1,7 @@
+description = "Search your Readwise highlights."
+prompt = """
+Activate the readwise librarian skill.
+
+Search my Readwise highlights for the following query: {{args}}. Please format the results as a list with the highlight text and the source.
+"""
+

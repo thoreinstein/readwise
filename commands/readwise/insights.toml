@@ -1,0 +1,8 @@
+description = "Surface new connections and ideas using semantic search for conceptual near-neighbors."
+prompt = """
+Activate the expert-librarian skill.
+
+Perform a semantic search of my Readwise highlights for "{{args}}". 
+
+Instead of looking for exact keyword matches, search for conceptually related "near words" and adjacent ideas. Your goal is to surface non-obvious connections and provide a synthesis of how these highlights relate to each other to generate new insights.
+"""
