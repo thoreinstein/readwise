@@ -1,0 +1,15 @@
+{
+  "name": "readwise",
+  "version": "1.0.0",
+  "description": "Readwise integration for Gemini CLI including an Expert Librarian skill.",
+  "mcpServers": {
+    "readwise": {
+      "command": "npx",
+      "args": ["-y", "@readwise/readwise-mcp"],
+      "env": {
+        "ACCESS_TOKEN": "$READWISE_TOKEN"
+      }
+    }
+  }
+}
+

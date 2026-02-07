@@ -1,0 +1,23 @@
+{
+  "name": "gemini-readwise-extension",
+  "version": "1.0.0",
+  "description": "Readwise integration for Gemini CLI",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@readwise/readwise-mcp": "0.0.7"
+  },
+  "keywords": [
+    "gemini",
+    "cli",
+    "extension",
+    "readwise",
+    "mcp"
+  ],
+  "author": "",
+  "license": "ISC"
+}
+
